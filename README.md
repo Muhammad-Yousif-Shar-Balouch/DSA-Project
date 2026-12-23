@@ -1,5 +1,9 @@
 # Hand Gesture Control using Computer Vision  
 
+<!-- shar-study-guide -->
+> **[Project guide](docs/project-guide.md)** · Architecture diagram, setup notes, verification checklist and [repository screenshot](docs/repository-view.png).
+
+
 This project demonstrates an innovative way to interact with your system using real-time hand gesture recognition powered by computer vision. With this program, you can control screen brightness, adjust system volume, zoom in/out, and even open random websites—all with simple hand gestures!  
 
 ## Features  
